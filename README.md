@@ -12,7 +12,7 @@
  
 - Integer Input Program 
 - Addition Calculator  
-- Type Function Program 
+- Type Function Program  
 - Comparison Operators Program   
 - Logical Operators Program
    
