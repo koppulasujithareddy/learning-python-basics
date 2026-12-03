@@ -14,7 +14,7 @@
 - Addition Calculator  
 - Type Function Program   
 - Comparison Operators Program   
-- Logical Operators Program
+- Logical Operators Program. 
    
 ## 🌱 About Me
 
